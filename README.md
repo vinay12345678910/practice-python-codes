@@ -5,4 +5,4 @@ problem solving, data science, AI and machinde learning.
 
 ## Completed Programs 
 
-1. Moives Reccommendation System
+1. Movies Reccommendation System
